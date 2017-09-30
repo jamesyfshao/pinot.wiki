@@ -18,7 +18,9 @@ This path should point the local folder containing core-site.xml and hdfs-site.x
 * **pinot.server.segment.fetcher.hdfs.hadoop.kerberos.principle=`<your kerberos principe>`**
 * **pinot.server.segment.fetcher.hdfs.hadoop.kerberos.keytab=`<your kerberos keytab>`**
 
-These two configs should be the corresponding Kerberos configuration if your Hadoop installation is secured with Kerberos. Please consult with Hadoop Kerberos guide on how to generate Kerberos security identification. You will also need to provide proper Hadoop dependencies jars to your Pinot startup scripts according to the version of the installed Hadoop system.
+These two configs should be the corresponding Kerberos configuration if your Hadoop installation is secured with Kerberos. Please consult with Hadoop Kerberos guide on how to generate Kerberos security identification. 
+
+You will also need to provide proper Hadoop dependencies jars from your Hadoop installation to your Pinot startup scripts.
 
 # Push HDFS segment to Pinot Controller:
 To push HDFS segment files to Pinot controller, you just need to ensure you have proper Hadoop configuration as we mentioned in the previous part. Then your remote segment creation/push job can send the HDFS path of your newly created segment files to the Pinot Controller and let it download the files.
