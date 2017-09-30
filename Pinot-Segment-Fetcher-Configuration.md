@@ -32,7 +32,7 @@ For example, the following curl requests to Controller will notify it to downloa
 # Implement your own segment fetcher for other systems
 You can also implement your own segment fetchers for other file systems and load into Pinot system with an external jar. All you need to do is to implement a class that extends the interface of [SegmentFetcher](https://github.com/linkedin/pinot/blob/master/pinot-common/src/main/java/com/linkedin/pinot/common/segment/fetcher/SegmentFetcher.java) and provides config to Pinot Controller and Server as follows:
 
-* ** pinot.server.segment.fetcher.`<protocol>`.class =`<class path to your implementation>`**
+* **pinot.server.segment.fetcher.`<protocol>`.class =`<class path to your implementation>`**
 
 You can also provide other configs to your fetcher under config root `pinot.server.segment.fetcher.<protocol>`
 
